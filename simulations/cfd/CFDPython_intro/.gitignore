@@ -1,0 +1,12 @@
+# Personal course environment and generated local state
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.ipynb_checkpoints/
+
+# Notebook/editor temporary files
+*.tmp
+*.log
+*.swp
+.DS_Store

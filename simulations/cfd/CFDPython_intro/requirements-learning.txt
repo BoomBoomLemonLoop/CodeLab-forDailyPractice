@@ -1,0 +1,9 @@
+# Personal learning environment used for the CFDPython notebooks.
+# Python: 3.12.14 (Windows); exact transitive versions remain in the local
+# materials environment record and are intentionally not copied from materials.
+numpy
+matplotlib
+scipy
+sympy
+ipykernel
+ipywidgets
